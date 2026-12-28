@@ -1,0 +1,11 @@
+// Copy this file to Local.xcconfig and fill in your own values.
+// Local.xcconfig is ignored by git.
+
+// Apple Developer team ID used at the project level.
+PROJECT_DEVELOPMENT_TEAM = YOUR_PROJECT_TEAM_ID
+
+// Apple Developer team ID used by the app target.
+TARGET_DEVELOPMENT_TEAM = YOUR_TARGET_TEAM_ID
+
+// Bundle identifier for the app.
+APP_BUNDLE_IDENTIFIER = com.example.YourApp

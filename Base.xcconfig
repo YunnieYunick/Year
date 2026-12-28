@@ -1,0 +1,5 @@
+// Shared build configuration. Private values live in Local.xcconfig.
+// Copy Local.xcconfig.example to Local.xcconfig to set them up.
+#include? "Local.xcconfig"
+
+DEVELOPMENT_TEAM = $(PROJECT_DEVELOPMENT_TEAM)
